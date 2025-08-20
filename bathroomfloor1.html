@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/images/logo-01.png">
+    <title>TILEX|bathroom floor</title>
+
+    <link rel="stylesheet" href="assets/style/navbar.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+        integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+        integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+    <link rel="stylesheet" href="assets/style/footer.css">
+    <style>
+        .box {
+            position: relative;
+            cursor: pointer;
+            margin: 20px;
+            overflow: hidden;
+        }
+
+        .box img {
+            width: 100%;
+            height: 100%;
+            transition: all .7s;
+        }
+
+        .content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.5);
+            flex-direction: column;
+            clip-path: circle(0% at 50% 50%);
+            transition: all .5s;
+            font-weight: bolder;
+
+        }
+/* scroll button  */
+#myBtnx {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 30px;
+            z-index: 99;
+            font-size: 18px;
+            border: none;
+            outline: none;
+            background-color: black;
+            cursor: pointer;
+            padding: 15px;
+            border-radius: 4px;
+            
+        }
+        .box img {
+            width: 100%;
+            height: 100%;
+            transition: all .7s;
+        }
+
+        footer {
+            width: 100%;
+        }
+
+        .ammar {
+            font-size: 50px;
+            text-align: center;
+            justify-content: center;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+
+            font-weight: 700;
+        }
+    </style>
+
+
+</head>
+
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-white sticky-top">
+        <div class="container-fluid" style="position: sticky;">
+            <a class="navbar-brand" href="#"><img src="assets/images/logo-01.png" class="rounded" alt="..."
+                    width="110px" style="width: 250px;"></a>
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#main_nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="main_nav">
+                <ul class="navbar-nav">
+                    <li class="nav-item active"> <a class="nav-link" href="index.html">Home </a> </li>
+
+                    <li class="nav-item dropdown" id="myDropdown">
+                        <a class="nav-link dropdown-toggle" href="bathroomwall1.html" data-bs-toggle="dropdown">
+                            Categories </a>
+                        <ul class="dropdown-menu">
+                            <li> <a class="dropdown-item" href="#"> Wall tiles &raquo; </a>
+                                <ul class="submenu dropdown-menu">
+                                    <li><a class="dropdown-item" href="bathroomwall1.html">Bathroom wall tiles </a>
+                                    <li><a class="dropdown-item" href="kitchenwall1.html">Kitchen wall tiles </a>
+                                    <li><a class="dropdown-item" href="livingroomwall1.html">Living room </a>
+                                    <li><a class="dropdown-item" href="bedroomwall1.html">Bedroom </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li> <a class="dropdown-item" href="#"> Floor tiles &raquo; </a>
+                                <ul class="submenu dropdown-menu">
+                                    <li><a class="dropdown-item" href="bathroomfloor1.html">Bathroom floor tiles</a>
+                                    <li><a class="dropdown-item" href="kitchenfloor1.html">Kitchen floor tiles</a>
+                                    <li><a class="dropdown-item" href="livingroomfloor1.html">Living room</a>
+                                    <li><a class="dropdown-item" href="bedroomfloor1.html">Bedroom</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li> <a class="dropdown-item" href="#"> Special tiles &raquo; </a>
+                                <ul class="submenu dropdown-menu">
+                                    <li><a class="dropdown-item" href="germfree.html">Germ free</a>
+                                    <li><a class="dropdown-item" href="tac1.html">Tac </a>
+                                    <li><a class="dropdown-item" href="antistatic1.html">Anti static</a>
+                                    <li><a class="dropdown-item" href="coolroof1.html">Cool roof</a>
+                                        <!-- <ul class="submenu dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Multi level 1</a></li>
+                                            <li><a class="dropdown-item" href="#">Multi level 2</a></li>
+                                        </ul> -->
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="expert.html"> Expert Corner </a></li>
+
+                    <li class="nav-item dropdown" id="myDropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Emporiums </a>
+                        <ul class="dropdown-menu">
+                            <li> <a class="dropdown-item" href="eporiums.html"> Karachi </a></li>
+                            <li> <a class="dropdown-item" href="eporiums.html"> Lahore </a></li>
+                            <li> <a class="dropdown-item" href="eporiums.html"> Islamabad </a></li>
+                            <li> <a class="dropdown-item" href="eporiums.html"> Peshawar </a></li>
+                            <li> <a class="dropdown-item" href="eporiums.html"> Rawalpindi </a></li>
+                            <li> <a class="dropdown-item" href="eporiums.html"> Multan </a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="contact us.html"> Contact Us </a></li>
+                    <li class="nav-items"><a class="nav-link" href="sign up 2.html"><img
+                        src="assets/images/add-user-removebg-preview.png" alt="" width="25px"></a></li>
+                </ul>
+            </div>
+            <!-- navbar-collapse.// -->
+        </div>
+
+    </nav>
+
+
+
+
+
+    <img src="assets/images/bathroomfloor.jpg" class="img-fluid" alt="..." width="100%">
+    <div class="container-fluid ammar">
+        <p>Bathroom Floor Tiles.</p>
+
+
+
+
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4" style="position: relative;">
+                    <div class="box">
+                        <img src="assets/images/woodenflooring (1).jpg" class="img-thumbnail" alt="..." width="100%">
+                        <div class=" content center"
+                            style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                        </div>
+                        <h2 style="text-align: center; font-weight: bold;">SQ-01</h2>
+                    </div>
+                </div>
+                <div class="col-md-4" style="position: relative;">
+                    <div class="box">
+                        <img src="assets/images/woodenflooring (2).jpg" class="img-thumbnail" alt="..." width="100%">
+                        <div class=" content center"
+                            style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                        </div>
+                        <h2 style="text-align: center; font-weight: bold;">SQ-02</h2>
+                    </div>
+                </div>
+
+                <div class="col-md-4" style="position: relative;">
+                    <div class="box">
+                        <img src="assets/images/wooden12.jpg" class="img-thumbnail" alt="..." width="100%">
+                        <div class=" content center"
+                            style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                        </div>
+                        <h2 style="text-align: center; font-weight: bold;">SQ-03</h2>
+                    </div>
+                </div>
+                <div class="col-md-4" style="position: relative;">
+                    <div class="box">
+                        <img src="assets/images/bathroom4.jpg" class="img-thumbnail" alt="...">
+                        <div class=" content center"
+                            style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%); width: 75%;">
+
+
+
+                        </div>
+                        <h2 style="text-align: center; font-weight: bold;">SQ-04</h2>
+                    </div>
+                </div>
+                <div class="col-md-4" style="position: relative;">
+                    <div class="box">
+                        <img src="assets/images/bathroom5.jpg" class="img-thumbnail" alt="..." width="100%">
+                        <div class=" content center"
+                            style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                        </div>
+                        <h2 style="text-align: center; font-weight: bold;">SQ-05</h2>
+                    </div>
+                </div>
+                <div class="col-md-4" style="position: relative;">
+                    <div class="box">
+                        <img src="assets/images/bathroom6.jpg" class="img-thumbnail" alt="..." width="100%">
+                        <div class=" content center"
+                            style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                        </div>
+                        <h2 style="text-align: center; font-weight: bold;">SQ-06</h2>
+                    </div>
+                </div>
+                <div class="col-md-4" style="position: relative;">
+                    <div class="box">
+                        <img src="assets/images/bathroom7.jpg" class="img-thumbnail" alt="..." width="100%">
+                        <div class=" content center"
+                            style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                        </div>
+                        <h2 style="text-align: center; font-weight: bold;">SQ-07</h2>
+                    </div>
+                </div>
+                <div class="col-md-4" style="position: relative;">
+                    <div class="box">
+                        <img src="assets/images/bathroom8.jpg" class="img-thumbnail" alt="..." width="100%">
+                        <div class=" content center"
+                            style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                        </div>
+                        <h2 style="text-align: center; font-weight: bold;">SQ-08</h2>
+                    </div>
+                </div>
+                <div class="col-md-4" style="position: relative;">
+                    <div class="box">
+                        <img src="assets/images/bathroom9.jpg" class="img-thumbnail" alt="..." width="100%">
+                        <div class=" content center"
+                            style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                        </div>
+                        <h2 style="text-align: center; font-weight: bold;">SQ-09</h2>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4" style="position: relative;">
+                        <div class="box">
+                            <img src="assets/images/bathroom123.jpg" class="img-thumbnail" alt="...">
+                            <div class=" content center"
+                                style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                            </div>
+                            <h2 style="text-align: center; font-weight: bold;">SQ-10</h2>
+                        </div>
+                    </div>
+                    <div class="col-md-4" style="position: relative;">
+                        <div class="box">
+                            <img src="assets/images/bathroom11.jpg" class="img-thumbnail" alt="..." width="100%">
+                            <div class=" content center"
+                                style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                            </div>
+                            <h2 style="text-align: center; font-weight: bold;">SQ-11</h2>
+                        </div>
+                    </div>
+                    <div class="col-md-4" style="position: relative;">
+                        <div class="box">
+                            <img src="assets/images/bathroom12.jpg" class="img-thumbnail" alt="..." width="100%">
+                            <div class=" content center"
+                                style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                            </div>
+                            <h2 style="text-align: center; font-weight: bold;">SQ-12</h2>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4" style="position: relative;">
+                        <div class="box">
+                            <img src="assets/images/bathroom13.jpg" class="img-thumbnail" alt="..." width="100%">
+                            <div class=" content center"
+                                style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                            </div>
+                            <h2 style="text-align: center; font-weight: bold;">SQ-13</h2>
+                        </div>
+                    </div>
+                    <div class="col-md-4" style="position: relative;">
+                        <div class="box">
+                            <img src="assets/images/bathroom14.jpg" class="img-thumbnail" alt="..." width="100%">
+                            <div class=" content center"
+                                style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                            </div>
+                            <h2 style="text-align: center; font-weight: bold;">SQ-14</h2>
+                        </div>
+                    </div>
+                    <div class="col-md-4" style="position: relative;">
+                        <div class="box">
+                            <img src="assets/images/bathroom15.jpg" class="img-thumbnail" alt="..." width="75%">
+                            <div class=" content center"
+                                style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                            </div>
+                            <h2 style="text-align: center; font-weight: bold;">SQ-15</h2>
+                        </div>
+                    </div>
+                    <div class="col-md-4" style="position: relative;">
+                        <div class="box">
+                            <img src="assets/images/bathroom16.jpg" class="img-thumbnail" alt="..." width="100%">
+                            <div class=" content center"
+                                style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                            </div>
+                            <h2 style="text-align: center; font-weight: bold;">SQ-16</h2>
+                        </div>
+                    </div>
+                    <div class="col-md-4" style="position: relative;">
+                        <div class="box">
+                            <img src="assets/images/bathroom17.jpg" class="img-thumbnail" alt="..." width="100%">
+                            <div class=" content center"
+                                style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                            </div>
+                            <h2 style="text-align: center; font-weight: bold;">SQ-17</h2>
+                        </div>
+                    </div>
+                    <div class="col-md-4" style="position: relative;">
+                        <div class="box">
+                            <img src="assets/images/bathroom20.jpg" class="img-thumbnail" alt="..." width="100%">
+                            <div class=" content center"
+                                style="position: absolute; top: 50%; left: 50%; transform: translate(-50% , -50%);">
+
+
+
+                            </div>
+                            <h2 style="text-align: center; font-weight: bold;">SQ-18</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+     <!--Footer start-->
+     <!-- <div style="background-color:gray ;color: white;width: 100% ;margin-top: 20px;">
+
+
+        <div class="container">
+            <div class="row pt-4">
+
+
+                <div class="col-md-3">
+
+                    <h3 class="font-weight-bold" style="color: #000;font-family:Times New Roman, Times, serif; ">
+                        Contact
+                        Us</h3><br>
+                    <p class="contact" style="font-size:large; font-family: 'Times New Roman', Times, serif;">
+                        Dubai, FL
+                    </p>
+                    <p class="contact" style="font-size:large; font-family: 'Times New Roman', Times, serif;">
+                        230-467-3598</p>
+                    <p class="contact" style="font-size:large;font-family: 'Times New Roman', Times, serif;">
+                        info@Tilex.com.com</p>
+
+
+                </div>
+
+
+                <div class="col-md-3">
+                    <h3 class="font-weight-bold" style="color: #000;font-family:Times New Roman, Times, serif; ">
+                        Quick
+                        Links</h3><br>
+                    <p class="linkc"><a href="index.html"> Home </a></p>
+                    <p class="linkc"><a href="#"> Categories </a></p>
+                    <p class="linkc"><a href="expert.html"> Expert Corner </a></p>
+                    <p class="linkc"><a href="eporiums.html"> Eporiums </a></p>
+                    <p class="linkc"><a href="contact us.html"> Contact Us </a></p>
+                </div>
+
+
+
+
+                <div class="col-md-3">
+                    <h3 class="font-weight-bold" style="color: #000; font-family:Times New Roman, Times, serif; ">
+                        Social
+                        Media</h3><br>
+                    <div class="social-media">
+
+                        <ul class="list-unstyled">
+                            <li><a href="#"> <i class="fab fa-facebook-f"> </i></a> </li>
+                            <li><a href="#"> <i class="fab fa-twitter"> </i></a> </li>
+                            <li><a href="#"> <i class="fab fa-instagram"> </i></a> </li>
+                            <li><a href="#"> <i class="fab fa-google-plus-g"> </i></a> </li>
+                            <li><a href="#"> <i class="fab fa-youtube"> </i></a> </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="col-md-3">
+                    <h4 class="font-weight-bold" style="color: #000; font-family:Times New Roman, Times, serif; ">
+                        Subcribe Our News Letter</h4><br>
+                    <form>
+                        <input type="text" name="subcribe" placeholder="Enter Gmail" class="form-control" required=""
+                            style="width:70% ;"><button class="btn btn-dark">Submit</button>
+                    </form>
+
+
+                </div>
+
+
+            </div>
+
+
+            <hr style="background-color: white;">
+            <div class="row pb-3">
+                <div class="offset-md-2 col-md-9">
+                    <h5 style="text-align: center;font-family:Times New Roman, Times, serif;  ">Copyright
+                        ©2022 All
+                        rights reserved</h5>
+
+                </div>
+            </div>
+        </div>
+    </div> -->
+
+    <!--Footer end-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    <!--Footer start-->
+    <section class="footer">
+        <!-- Footer -->
+        <footer class="bg-light text-dark">
+            <!-- Grid container -->
+            <div class="container p-4">
+                <!--Grid row-->
+                <div class="row">
+                    <!--Grid column-->
+                    <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
+
+
+                        <p>
+                            <img src="assets/images/logo.png" alt="">
+                        </p>
+                        <br>
+                        <br>
+                    </div>
+
+
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0" style="font: size 20px; margin-top: 20px;">
+                        <h3 class="text-uppercase">Products</h3>
+
+                        <ul class="list-unstyled mb-0" style="font-size: 12px ;">
+                            <li>
+                                <a href="bathroomwall1.html" class="text-dark" style="text-decoration: none;">Bathroom
+                                    Tiles</a>
+                            </li>
+                            <li>
+                                <a href="kitchenwall1.html" class="text-dark" style="text-decoration: none;">Kitchen
+                                    Tiles</a>
+                            </li>
+                            <li>
+                                <a href="tac1.html" class="text-dark" style="text-decoration: none;">Tac Tiles</a>
+                            </li>
+                            <li>
+                                <a href="coolroof1.html" class="text-dark" style="text-decoration: none;"> Cool-Roof
+                                    Tiles</a>
+                            </li>
+
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0" style=" margin-top: 20px;">
+                        <h3 class="text-uppercase">Information</h3>
+
+                        <ul class="list-unstyled mb-0" style="font-size: 12px ;">
+
+                            <li>
+                                <a href="index.html" class="text-dark" style="text-decoration: none;">Home</a>
+                            </li>
+                            <li>
+                                <a href="#!" class="text-dark" style="text-decoration: none;">Sign Up</a>
+                            </li>
+                            <li>
+                                <a href="contact us.html" class="text-dark" style="text-decoration: none;">Contact
+                                    Us</a>
+                            </li>
+                            <li>
+                                <a href="eporiums.html" class="text-dark" style="text-decoration: none;">Emporiums</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <h3 class="text-uppercase">OUR LOCATION</h3>
+
+                    <ul class="list-unstyled mb-0"">
+      <li>
+        <h5>  <a>SD-1, Block A North Nazimabad Town, Karachi, Karachi City, Sindh 74700 </a></h5>
+      </li>
+
+
+    </ul>
+</div>
+    
+    
+  <div class=" col-sm-12" style="text-align: center; padding: 10px;">
+                        <div class="row">
+                            <div class="col-sm-12" style="width: 10%;  display: flex;">
+                                <img src="assets/images/facebook (3).png" alt="">
+                                <img src="assets/images/youtube.png" alt="" style="padding-left: 20px;">
+                                <img src="assets/images/whatsapp.png" alt="" style="padding-left: 20px;">
+                                <img src="assets/images/instagram.png" alt="" style="padding-left: 20px;">
+                                <img src="assets/images/twitter.png" alt="" style="padding-left: 20px;">
+                            </div>
+                        </div>
+
+
+
+
+
+
+
+                </div>
+            </div>
+
+
+
+            <div class="text-center p-3" style="text-decoration: none;" ">
+            © 2022 
+           Copyright © 2022 TILEX & Ceramics Limited | All Rights Reserved
+          </div>
+    
+        </footer>
+     
+      </section>
+       <!--Footer end-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       
+    <button onclick="topFunction()" id="myBtnx" title="Go to top">
+        <div class="imgy" style="width:20px ; height: 20px;"><img src="assets/images/arrow.png" alt="" width="30px"
+                style="margin-left:-5px;"></div>
+    </button>
+
+
+
+    <script>
+        //Get the button
+        var mybutton = document.getElementById("myBtnx");
+
+        // When the user scrolls down 20px from the top of the document, show the button
+        window.onscroll = function () { scrollFunction() };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                mybutton.style.display = "block";
+            } else {
+                mybutton.style.display = "none";
+            }
+        }
+
+        // When the user clicks on the button, scroll to the top of the document
+        function topFunction() {
+            document.body.scrollTop = 0;
+            document.documentElement.scrollTop = 0;
+        }
+    </script>
+
+
+
+
+
+
+
+</body>
+
+</html>

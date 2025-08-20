@@ -1,0 +1,102 @@
+/* navbar */
+
+.nav-link {
+    color: #0000008c !important;
+}
+
+#main_nav{
+    margin-left: 20%;
+}
+
+.rounded {
+    margin-left: 60px;
+}
+
+.dropdown-item:focus, .dropdown-item:hover{
+    background-color: grey !important;
+    color: white !important;
+    border-radius: 3px;
+}
+
+
+ul.navbar-nav {
+    font-size: 22px;
+    font-weight: 500;
+    margin: -3px;
+}
+
+a.nav-link:hover {
+    color: white !important;
+}
+
+.nav-link:hover{
+    background-color: grey;
+    color: white;
+    border-radius: 3px;
+}
+
+.custom-toggler .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,102,203, 0.5)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E") !important;
+  }
+  
+  .custom-toggler.navbar-toggler {
+    border-color: rgb(255,102,203) !important;
+  } 
+
+
+.dropdown-menu li{ position: relative; 	}
+.nav-item .submenu{ 
+    display: none;
+    position: absolute;
+    left:100%; top:-7px;
+}
+.nav-item .submenu-left{ 
+    right:100%; left:auto;
+}
+
+.dropdown-menu > li:hover{ background-color: #f1f1f1 }
+.dropdown-menu > li:hover > .submenu{ display: block; }
+
+
+/* ============ desktop view .end// ============ */
+
+/* ============ small devices ============ */
+@media (max-width:993px) {
+  .dropdown-menu .dropdown-menu{
+      margin-left:0.7rem; margin-right:0.7rem; margin-bottom: .5rem;
+  }
+  .rounded {
+    margin-left: 20px;
+}
+#main_nav {
+    margin-left: unset;
+}
+
+ul.navbar-nav {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.nav-link:hover{
+    background-color: grey;
+    color: white;
+    border-radius: 3px;
+}
+
+
+.dropdown-menu > li:hover {
+    background-color: #808080;
+}
+
+.dropdown-menu > a.li:hover {
+    color: white;
+}
+
+.nav-item .submenu:hover{
+    display: block;
+}
+
+}	
+        
+/* ============ small devices .end// ============ */
+/* navbar end */
